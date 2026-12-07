@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "trueanti"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  F",
+    " R ",
+    "G  "
+  ],
+  "key": {
+    "F": {
+      "item": "minecraft:feather"
+    },
+    "R": {
+      "tag": "c:rods/wooden"
+    },
+    "G": {
+      "item": "trueanti:micronano_glowstone"
+    }
+  },
+  "result": {
+    "id": "canvascraft:pixel_brush",
+    "count": 1
+  }
+}

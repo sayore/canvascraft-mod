@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "trueanti"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "trueanti:antiblock"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "result": {
+    "id": "canvascraft:canvas_block",
+    "count": 1,
+    "components": {
+      "canvascraft:canvas_settings": {
+        "face_textures": ["default_canvas", "default_canvas", "default_canvas", "default_canvas", "default_canvas", "default_canvas"],
+        "lit": true,
+        "shadowless": true
+      }
+    }
+  }
+}
