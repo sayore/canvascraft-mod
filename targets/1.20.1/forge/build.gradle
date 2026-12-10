@@ -1,0 +1,67 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+group = 'com.canvascraft'
+version = '1.0.0'
+base.archivesName = 'canvascraft-forge-1.20.1'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        client {
+            workingDirectory project.file('run')
+            mods { canvascraft { source sourceSets.main } }
+        }
+        server {
+            workingDirectory project.file('run-server')
+            args '--nogui'
+            mods { canvascraft { source sourceSets.main } }
+        }
+    }
+}
+
+sourceSets.main {
+    java.srcDir '../common/src/main/java'
+    resources.srcDir '../common/src/main/resources'
+}
+
+repositories {
+    maven { name = 'BlameJared'; url = 'https://maven.blamejared.com/' }
+    maven { name = 'Modrinth'; url = 'https://api.modrinth.com/maven' }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.29'
+    compileOnly fg.deobf('mezz.jei:jei-1.20.1-common-api:15.20.0.106')
+    compileOnly fg.deobf('mezz.jei:jei-1.20.1-forge-api:15.20.0.106')
+    compileOnly fg.deobf('maven.modrinth:jade:11.13.3+forge')
+}
+
+tasks.named('processResources', ProcessResources) {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    def props = [
+        mod_id                 : 'canvascraft',
+        mod_name               : 'CanvasCraft',
+        mod_version            : project.version,
+        mod_authors            : 'Amelie',
+        mod_license            : 'MIT',
+        mod_description        : 'In-game 16x16 Pixel Art Block Editor with a 1024x1024 Dynamic GPU Texture Atlas and TrueAnti shadowless integration.',
+        minecraft_version_range: '[1.20.1,1.20.2)',
+        forge_version_range    : '[47.4,)',
+        loader_version_range   : '[47,)'
+    ]
+    inputs.properties props
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) { expand props }
+}
+
+tasks.named('jar', Jar) {
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}

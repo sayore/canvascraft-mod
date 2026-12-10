@@ -1,0 +1,36 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "trueanti"
+        }
+      ],
+      "recipe": {
+        "type": "canvascraft:shaped_with_settings",
+        "category": "building",
+        "pattern": [
+          "SSS",
+          "SGS",
+          "SSS"
+        ],
+        "key": {
+          "S": {
+            "tag": "forge:stone"
+          },
+          "G": {
+            "item": "trueanti:micronano_glowstone"
+          }
+        },
+        "result": {
+          "item": "canvascraft:canvas_block",
+          "count": 16
+        },
+        "canvas_lit": true,
+        "canvas_shadowless": true
+      }
+    }
+  ]
+}

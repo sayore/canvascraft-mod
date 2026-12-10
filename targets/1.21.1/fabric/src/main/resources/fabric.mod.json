@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_authors}"
+  ],
+  "license": "${mod_license}",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.canvascraft.fabric.CanvasFabric"
+    ],
+    "client": [
+      "com.canvascraft.fabric.CanvasFabricClient"
+    ],
+    "jei_mod_plugin": [
+      "com.canvascraft.compat.jei.CanvasJeiPlugin"
+    ],
+    "jade": [
+      "com.canvascraft.compat.jade.CanvasJadePlugin"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

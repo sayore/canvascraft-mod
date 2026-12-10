@@ -1,0 +1,31 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "trueanti"
+        }
+      ],
+      "recipe": {
+        "type": "canvascraft:shaped_with_settings",
+        "category": "building",
+        "ingredients": [
+          {
+            "item": "trueanti:antiblock"
+          },
+          {
+            "item": "minecraft:paper"
+          }
+        ],
+        "result": {
+          "item": "canvascraft:canvas_block",
+          "count": 1
+        },
+        "canvas_lit": true,
+        "canvas_shadowless": true
+      }
+    }
+  ]
+}

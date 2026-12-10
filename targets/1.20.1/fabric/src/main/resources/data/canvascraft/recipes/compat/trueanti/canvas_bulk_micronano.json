@@ -1,0 +1,31 @@
+{
+  "type": "canvascraft:shaped_with_settings",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "SGS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stone"
+    },
+    "G": {
+      "item": "trueanti:micronano_glowstone"
+    }
+  },
+  "result": {
+    "item": "canvascraft:canvas_block",
+    "count": 16
+  },
+  "canvas_lit": true,
+  "canvas_shadowless": true,
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "trueanti"
+      ]
+    }
+  ]
+}

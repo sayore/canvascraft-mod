@@ -1,0 +1,18 @@
+{
+  "itemGroup.canvascraft": "CanvasCraft",
+  "block.canvascraft.canvas_block": "Leinwand-Block",
+  "item.canvascraft.pixel_brush": "Pixel-Pinsel",
+  "tooltip.canvascraft.pixel_brush": "Shift+Rechtsklick zum Kopieren, Rechtsklick zum Stempeln",
+  "message.canvascraft.brush_copied": "Leinwand-Textur & Einstellungen auf Pixel-Pinsel kopiert",
+  "message.canvascraft.brush_applied": "Pixel-Pinsel-Textur & Einstellungen angewendet",
+  "message.canvascraft.shadowless_on": "TrueAnti-Modus: Schattenlos AN",
+  "message.canvascraft.shadowless_off": "TrueAnti-Modus: Schattenlos AUS",
+  "message.canvascraft.sampled_block": "%s gesampelt (Textur & Palette bereit!)",
+  "jei.canvascraft.canvas_block.info": "Selbst bemalbarer 16x16-Block auf einem 1024x1024 Dynamic GPU Texture Atlas. Rechtsklick öffnet den Pixel-Editor mit Licht-Toggle (0/15) und TrueAnti-Schattenlos-Modus.",
+  "jei.canvascraft.pixel_brush.info": "Shift+Rechtsklick auf einen Leinwand-Block kopiert Textur & Einstellungen, Rechtsklick stempelt sie auf andere Leinwand-Blöcke.",
+  "jade.canvascraft.texture": "Textur: %s",
+  "jade.canvascraft.light_on": "Licht: AN (15)",
+  "jade.canvascraft.light_off": "Licht: AUS (0)",
+  "jade.canvascraft.shadowless_on": "TrueAnti: Schattenlos AN",
+  "jade.canvascraft.shadowless_off": "Schattierung: Normal"
+}

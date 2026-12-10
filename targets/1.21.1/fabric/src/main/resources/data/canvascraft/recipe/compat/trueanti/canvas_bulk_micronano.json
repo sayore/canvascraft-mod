@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "SGS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "tag": "c:stones"
+    },
+    "G": {
+      "item": "trueanti:micronano_glowstone"
+    }
+  },
+  "result": {
+    "id": "canvascraft:canvas_block",
+    "count": 16,
+    "components": {
+      "canvascraft:canvas_settings": {
+        "face_textures": [
+          "default_canvas",
+          "default_canvas",
+          "default_canvas",
+          "default_canvas",
+          "default_canvas",
+          "default_canvas"
+        ],
+        "lit": true,
+        "shadowless": true
+      }
+    }
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "trueanti"
+      ]
+    }
+  ]
+}

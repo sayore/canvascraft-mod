@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "canvascraft:block/canvas_block"
+    },
+    "lit=true": {
+      "model": "canvascraft:block/canvas_block"
+    }
+  }
+}

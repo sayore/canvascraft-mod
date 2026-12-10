@@ -1,0 +1,18 @@
+{
+  "itemGroup.canvascraft": "CanvasCraft",
+  "block.canvascraft.canvas_block": "Canvas Block",
+  "item.canvascraft.pixel_brush": "Pixel Brush",
+  "tooltip.canvascraft.pixel_brush": "Shift+Right-Click to copy, Right-Click to stamp",
+  "message.canvascraft.brush_copied": "Copied Canvas texture & settings to Pixel Brush",
+  "message.canvascraft.brush_applied": "Applied Pixel Brush texture & settings",
+  "message.canvascraft.shadowless_on": "TrueAnti Mode: Shadowless ON",
+  "message.canvascraft.shadowless_off": "TrueAnti Mode: Shadowless OFF",
+  "message.canvascraft.sampled_block": "Sampled %s (Texture & Palette ready!)",
+  "jei.canvascraft.canvas_block.info": "Paintable 16x16 block backed by a 1024x1024 Dynamic GPU Texture Atlas. Right-click to open the Pixel Editor, toggle Light (0/15), or enable TrueAnti Shadowless Mode.",
+  "jei.canvascraft.pixel_brush.info": "Shift+Right-Click a Canvas Block to copy its painted texture and settings, then Right-Click other Canvas Blocks to stamp them.",
+  "jade.canvascraft.texture": "Texture: %s",
+  "jade.canvascraft.light_on": "Light: ON (15)",
+  "jade.canvascraft.light_off": "Light: OFF (0)",
+  "jade.canvascraft.shadowless_on": "TrueAnti: Shadowless ON",
+  "jade.canvascraft.shadowless_off": "Shading: Normal"
+}
